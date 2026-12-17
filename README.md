@@ -52,3 +52,7 @@
 
 **Tools & Collaboration**<br>
 <img src="https://skillicons.dev/icons?i=git,github,unity" alt="Git, GitHub, Unity">
+
+## GitHub Stats
+
+![Yunseong Jeong's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dev-yunseong&show_icons=true&show=reviews&theme=transparent&hide_title=true)
